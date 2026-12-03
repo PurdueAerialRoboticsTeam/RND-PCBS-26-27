@@ -37,7 +37,7 @@
 				)
 			)
 			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-				(at 0 0 0)
+				(at 0 -21.59 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -48,7 +48,7 @@
 				)
 			)
 			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ina138.pdf"
-				(at 0 0.127 0)
+				(at 0 -19.05 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -59,7 +59,7 @@
 				)
 			)
 			(property "Description" "High-Side Measurement Current Shunt Monitor, 36V, SOT-23-5"
-				(at 0 0 0)
+				(at 0 -16.51 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -130,7 +130,7 @@
 					(name "GND"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
@@ -148,7 +148,7 @@
 					(name "+"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
@@ -166,7 +166,7 @@
 					(name "-"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
@@ -184,7 +184,7 @@
 					(name "V+"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
@@ -763,9 +763,6 @@
 			(embedded_fonts no)
 		)
 		(symbol "Connector:Conn_01x03_Pin"
-			(pin_numbers
-				(hide yes)
-			)
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -776,7 +773,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 5.08 0)
+				(at -0.508 5.588 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -786,7 +783,7 @@
 				)
 			)
 			(property "Value" "Conn_01x03_Pin"
-				(at 0 -5.08 0)
+				(at 0.508 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -818,7 +815,7 @@
 				)
 			)
 			(property "Description" "Generic connector, single row, 01x03, script generated"
-				(at 0 0 0)
+				(at -5.08 -3.302 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -861,79 +858,10 @@
 				)
 			)
 			(symbol "Conn_01x03_Pin_1_1"
-				(rectangle
-					(start 0.8636 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 2.54) (xy 0.8636 2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 0.8636 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -2.54) (xy 0.8636 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 				(pin passive line
-					(at 5.08 2.54 180)
-					(length 3.81)
-					(name "Pin_1"
+					(at 0 -2.54 180)
+					(length 1.27)
+					(name "Pin_3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -949,8 +877,8 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
+					(at 0 0 180)
+					(length 1.27)
 					(name "Pin_2"
 						(effects
 							(font
@@ -967,9 +895,9 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 3.81)
-					(name "Pin_3"
+					(at 0 2.54 180)
+					(length 1.27)
+					(name "Pin_1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3083,7 +3011,7 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U1"
+			(property "Reference" "U"
 				(at 30.48 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3417,12 +3345,10 @@
 						)
 					)
 				)
-			)
-			(symbol "LMZ12008TZ_NOPB_1_1"
-				(pin power_in line
+				(pin unspecified line
 					(at 60.96 0 180)
 					(length 7.62)
-					(name "PGND"
+					(name "12"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3435,6 +3361,105 @@
 								(size 1.27 1.27)
 							)
 						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 			)
@@ -4353,6 +4378,16 @@
 		)
 		(uuid "92c56051-c094-477a-8ea5-ce5d3279a623")
 	)
+	(text "Mounting holes"
+		(exclude_from_sim no)
+		(at 187.198 374.396 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "95287bb6-8d8b-46d7-a091-15d7bd2ef185")
+	)
 	(text "Cube can sense servo rail.\nNo power here"
 		(exclude_from_sim no)
 		(at 339.09 233.934 0)
@@ -4519,6 +4554,12 @@
 		(uuid "fd31a18d-6146-48df-84ad-c1468116bec7")
 	)
 	(junction
+		(at 360.68 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0245f655-55cc-4940-80dd-b1a7ce916539")
+	)
+	(junction
 		(at 67.31 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4531,12 +4572,6 @@
 		(uuid "09d2a2b0-7366-4880-b526-29ab01fce7f3")
 	)
 	(junction
-		(at 363.22 149.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0bb447da-a0ad-438f-8801-924abf2b08e4")
-	)
-	(junction
 		(at 500.38 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4547,6 +4582,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0cf166d8-d948-42a2-9107-f3ac36f696b7")
+	)
+	(junction
+		(at 360.68 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0d92632f-8c70-4e8f-8e5e-70309b79610f")
 	)
 	(junction
 		(at 454.66 114.3)
@@ -4571,12 +4612,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "12ec39df-71ee-4fa1-8e38-92da3fcc4f96")
-	)
-	(junction
-		(at 363.22 172.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "13f138c8-21c1-4e32-9189-d2e25d870d1c")
 	)
 	(junction
 		(at 154.94 198.12)
@@ -4621,28 +4656,16 @@
 		(uuid "2092f579-9ee7-47d3-b6f1-f6a911004346")
 	)
 	(junction
-		(at 360.68 167.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "232b9445-043e-41e4-801f-bb4b97cb416d")
-	)
-	(junction
 		(at 59.69 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "24fa51a8-824d-4729-b5ae-00ca9cfe3a2b")
 	)
 	(junction
-		(at 360.68 160.02)
+		(at 360.68 170.18)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "251d9b47-062a-490f-a4c5-4214597adbd0")
-	)
-	(junction
-		(at 363.22 160.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "25f8904a-a030-4ae6-a6d1-a03ffddd75c0")
+		(uuid "25a3b7c1-f668-4686-b940-454cd6c39ffc")
 	)
 	(junction
 		(at 58.42 53.34)
@@ -4661,6 +4684,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2803b440-3425-43a8-81cd-03183a4e7e27")
+	)
+	(junction
+		(at 360.68 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2895abf0-dd8b-4ab6-a75f-9971e2eedc5c")
 	)
 	(junction
 		(at 66.04 405.13)
@@ -4705,12 +4734,6 @@
 		(uuid "33dfdc04-4062-4b0c-883b-1c40df5372fd")
 	)
 	(junction
-		(at 363.22 162.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3414454c-2241-41ad-955a-62803eb0faf0")
-	)
-	(junction
 		(at 50.8 210.82)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4723,16 +4746,28 @@
 		(uuid "3632f135-eec6-42d4-b4db-7d7dfec7ab55")
 	)
 	(junction
-		(at 363.22 152.4)
+		(at 360.68 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3bcd0ebb-1c0e-4443-a495-be35e8ec45a6")
+		(uuid "39afcfa1-4ccf-4210-b5e7-5c3c8eb0a03e")
 	)
 	(junction
-		(at 360.68 177.8)
+		(at 363.22 162.56)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3e2273d2-9d49-49b2-977c-69c9a96a04e5")
+		(uuid "3a389886-50fc-41bd-a29b-1a98a45d8888")
+	)
+	(junction
+		(at 363.22 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3d19b0f0-782e-4588-9f38-bc1ae47ddea4")
+	)
+	(junction
+		(at 363.22 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3f6c1684-9513-46ae-8a8b-40be97c8d005")
 	)
 	(junction
 		(at 57.15 265.43)
@@ -4759,10 +4794,16 @@
 		(uuid "41c8a10b-cb6d-4a6b-b93b-98ad5b72421a")
 	)
 	(junction
-		(at 363.22 177.8)
+		(at 360.68 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "494d7e5d-b14d-42ac-b82d-3016e1400730")
+		(uuid "43ac1ec7-2de7-4dd7-92a2-1416861398a3")
+	)
+	(junction
+		(at 363.22 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4468bb86-c5d9-4cfa-a832-efaf26d5d8b7")
 	)
 	(junction
 		(at 127 218.44)
@@ -4777,10 +4818,22 @@
 		(uuid "4cbe3120-281f-447c-97f5-3fb4623eaaed")
 	)
 	(junction
-		(at 360.68 147.32)
+		(at 360.68 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "567fe560-3641-41ba-a8e5-5018b546ee79")
+		(uuid "52b61ea5-ba73-4e63-aa37-5e92b5eb5563")
+	)
+	(junction
+		(at 360.68 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "572cd80f-fbea-4b5a-9044-21eb67edb329")
+	)
+	(junction
+		(at 360.68 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "585ff405-c95f-4f6a-99ef-a8a02ef35495")
 	)
 	(junction
 		(at 500.38 308.61)
@@ -4789,28 +4842,16 @@
 		(uuid "5a3fb0ce-80c7-4bb9-9538-ac34a1f24ea5")
 	)
 	(junction
-		(at 363.22 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5ac25ecc-0522-478c-9b02-2e3f07d6a80b")
-	)
-	(junction
 		(at 64.77 322.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5b45b4ca-7118-4326-9a3d-e73098d07202")
 	)
 	(junction
-		(at 360.68 152.4)
+		(at 360.68 171.45)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5c17f3e9-0524-4c3d-8cfc-a53f3a346986")
-	)
-	(junction
-		(at 360.68 172.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5ca10cbf-3c2f-4720-bc87-abaecb7ad199")
+		(uuid "6020f120-aaff-415f-a3e8-bf30faaca44e")
 	)
 	(junction
 		(at 105.41 107.95)
@@ -4861,12 +4902,6 @@
 		(uuid "6bc4ba71-301d-4b3b-95cd-d253eaf377aa")
 	)
 	(junction
-		(at 360.68 157.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6ccd5cdd-4c1d-428b-80ef-3aa64f9f7655")
-	)
-	(junction
 		(at 462.28 182.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4877,6 +4912,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "70c7386c-1568-40bc-9ce1-9773178b9b87")
+	)
+	(junction
+		(at 360.68 172.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "74ce25a6-2612-4e86-b2b3-5dd22e06c971")
 	)
 	(junction
 		(at 154.94 218.44)
@@ -4891,10 +4932,22 @@
 		(uuid "75a392e0-6c86-42fc-9275-e6e54f7326cf")
 	)
 	(junction
+		(at 363.22 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "76428527-79ab-4501-aba8-0af85d8a61a1")
+	)
+	(junction
 		(at 462.28 308.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "76f3accf-acca-4956-ae44-617b15fad4b6")
+	)
+	(junction
+		(at 363.22 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "779607ed-d608-48f4-9c59-93ee9bd54c81")
 	)
 	(junction
 		(at 67.31 149.86)
@@ -4933,6 +4986,18 @@
 		(uuid "7e01d041-2f8f-4e2c-9fcc-c88fca5caf59")
 	)
 	(junction
+		(at 363.22 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7e9d0f00-4294-412a-8283-f90e0147cb9f")
+	)
+	(junction
+		(at 363.22 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7f74a5f5-3dd8-43d6-8886-6885727ab9aa")
+	)
+	(junction
 		(at 259.08 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4951,22 +5016,22 @@
 		(uuid "87e2b39b-a3a8-48f2-ad50-8a3da6d3c849")
 	)
 	(junction
+		(at 363.22 175.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8bd7c0a2-82b3-4a5b-9418-4ad80539a9ca")
+	)
+	(junction
 		(at 143.51 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8e26f992-bfe5-4b33-9a43-878ba063913c")
 	)
 	(junction
-		(at 360.68 144.78)
+		(at 363.22 170.18)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9304a014-da2f-49be-a14c-a18d60d62fa7")
-	)
-	(junction
-		(at 360.68 176.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9485516c-1164-4dd1-89f1-0794e1516fcb")
+		(uuid "9304cb14-10d1-474e-a287-39bc9d4e1254")
 	)
 	(junction
 		(at 45.72 63.5)
@@ -4981,6 +5046,12 @@
 		(uuid "979249d6-e2a8-45bd-bb56-6cbd607e5549")
 	)
 	(junction
+		(at 360.68 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "97ee035f-fb05-457f-9408-d4722e03e423")
+	)
+	(junction
 		(at 454.66 156.21)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4993,22 +5064,10 @@
 		(uuid "9812f492-b929-46b4-91d8-a2df574c54bb")
 	)
 	(junction
-		(at 363.22 157.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "99bb0eda-13ff-47fa-aebb-0cb5d025f01a")
-	)
-	(junction
 		(at 64.77 304.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9ad397b1-6b10-4b18-a706-81425230f089")
-	)
-	(junction
-		(at 363.22 167.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9dc1747d-4e0e-4b44-aab0-6b3f57deebf8")
 	)
 	(junction
 		(at 462.28 200.66)
@@ -5047,16 +5106,16 @@
 		(uuid "a81dc594-8b5a-479f-a11f-7e4287c7d23e")
 	)
 	(junction
-		(at 360.68 156.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a8f3a83d-8195-41bb-b88a-4f0b3af97034")
-	)
-	(junction
 		(at 266.7 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b278c8af-8650-4596-928f-466765b577fa")
+	)
+	(junction
+		(at 360.68 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b437fdf1-064d-4b47-8f1e-a390953836b2")
 	)
 	(junction
 		(at 468.63 232.41)
@@ -5071,16 +5130,16 @@
 		(uuid "b523b40e-c134-431b-92cf-7dd69f386bb3")
 	)
 	(junction
-		(at 360.68 149.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b7f7be87-a43e-45b9-84a6-c80e91c40021")
-	)
-	(junction
 		(at 462.28 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b8e9577b-06d8-4a9e-889d-24836192b8c4")
+	)
+	(junction
+		(at 363.22 172.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b9738c4a-dea2-4432-9902-aaf0fa2a8048")
 	)
 	(junction
 		(at 374.65 46.99)
@@ -5105,6 +5164,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c2c279af-fdbb-438b-9349-8bdd123d6777")
+	)
+	(junction
+		(at 363.22 177.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c30720b8-0d5e-43f0-bcdb-745045bfa151")
 	)
 	(junction
 		(at 135.89 148.59)
@@ -5137,10 +5202,10 @@
 		(uuid "cf8e5ecd-45e9-48db-9573-8c7de55e6bde")
 	)
 	(junction
-		(at 363.22 147.32)
+		(at 360.68 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d53fa188-9d11-4665-ad44-b9659e6a5a26")
+		(uuid "d42898da-8f5b-4bf8-a752-d67f2aeccd76")
 	)
 	(junction
 		(at 63.5 200.66)
@@ -5179,12 +5244,6 @@
 		(uuid "da65149f-fbef-4e57-8fd2-0e39d437ac13")
 	)
 	(junction
-		(at 360.68 175.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "db535456-8207-4a62-afe9-e1b182c6985a")
-	)
-	(junction
 		(at 342.9 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5209,16 +5268,16 @@
 		(uuid "deb83702-644b-4e9d-82c7-8756b746bd99")
 	)
 	(junction
-		(at 360.68 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "df05ab66-4724-436f-8937-5d99d06da542")
-	)
-	(junction
 		(at 118.11 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "df42b701-20d4-4924-bdec-8d4e245019bf")
+	)
+	(junction
+		(at 363.22 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e0b0aa68-f6ea-4467-be9b-0e6c0b1d479f")
 	)
 	(junction
 		(at 468.63 250.19)
@@ -5233,12 +5292,6 @@
 		(uuid "e1da0b68-adfd-4900-afd5-ac7dfd57a0d3")
 	)
 	(junction
-		(at 360.68 162.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e2b3b56a-7798-43c6-b0c5-234e75c27054")
-	)
-	(junction
 		(at 46.99 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5249,12 +5302,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e53a9c31-9059-44dc-989b-b45a8b0bad6d")
-	)
-	(junction
-		(at 363.22 170.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e905ebf5-06d7-4d19-b2da-01de5b4562e1")
 	)
 	(junction
 		(at 127 195.58)
@@ -5281,34 +5328,22 @@
 		(uuid "f06129e5-19f5-4edd-859c-ae1d06cfee00")
 	)
 	(junction
-		(at 363.22 175.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f1ed6c6a-3f90-4a42-9386-73e4a16caedd")
-	)
-	(junction
-		(at 363.22 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f43b6cbf-e062-47da-98ac-3841218fc426")
-	)
-	(junction
 		(at 64.77 283.21)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f461b0e3-9c4c-4ddd-a7f1-54fdb61f1ee0")
 	)
 	(junction
+		(at 360.68 177.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f857f247-5f79-4204-96c0-42eb588529a5")
+	)
+	(junction
 		(at 259.08 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f880ecdb-43fd-4bec-8426-74f76c8c004f")
-	)
-	(junction
-		(at 360.68 170.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f987aee5-8b65-45e4-91d3-7a761f071549")
 	)
 	(junction
 		(at 78.74 149.86)
@@ -5460,16 +5495,6 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 147.32) (xy 360.68 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0121efbe-cd52-4178-9860-f8867fc43fa1")
-	)
-	(wire
-		(pts
 			(xy 64.77 265.43) (xy 64.77 270.51)
 		)
 		(stroke
@@ -5550,6 +5575,16 @@
 	)
 	(wire
 		(pts
+			(xy 360.68 139.7) (xy 360.68 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05659bc9-1986-4ff8-9ed6-57215b08e72a")
+	)
+	(wire
+		(pts
 			(xy 266.7 180.34) (xy 275.59 180.34)
 		)
 		(stroke
@@ -5577,16 +5612,6 @@
 			(type default)
 		)
 		(uuid "06d2da5a-2a7c-4ce8-87e1-a1abf5116829")
-	)
-	(wire
-		(pts
-			(xy 363.22 140.97) (xy 363.22 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "074dcdee-40c8-4629-87af-6d856ac665a2")
 	)
 	(wire
 		(pts
@@ -5677,16 +5702,6 @@
 			(type default)
 		)
 		(uuid "0b40271f-6999-4814-b324-ae8097a5f1b3")
-	)
-	(wire
-		(pts
-			(xy 363.22 175.26) (xy 363.22 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b7f2ebf-0b34-405a-bc52-1b57356d0c99")
 	)
 	(wire
 		(pts
@@ -5830,16 +5845,6 @@
 	)
 	(wire
 		(pts
-			(xy 363.22 149.86) (xy 363.22 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14e22dd6-ec57-4430-b048-c889386e329c")
-	)
-	(wire
-		(pts
 			(xy 342.9 39.37) (xy 342.9 46.99)
 		)
 		(stroke
@@ -5867,16 +5872,6 @@
 			(type default)
 		)
 		(uuid "157686ef-b4e1-4775-a88d-da7cb3bb48ae")
-	)
-	(wire
-		(pts
-			(xy 360.68 149.86) (xy 360.68 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "15e93abb-2134-46d1-afd0-c7f6306dff76")
 	)
 	(wire
 		(pts
@@ -5930,16 +5925,6 @@
 	)
 	(wire
 		(pts
-			(xy 339.09 172.72) (xy 358.14 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c0c1b8d-bcd2-49b2-b754-c5d416bbdaf8")
-	)
-	(wire
-		(pts
 			(xy 64.77 297.18) (xy 91.44 297.18)
 		)
 		(stroke
@@ -5947,6 +5932,16 @@
 			(type default)
 		)
 		(uuid "1c289d9b-f14d-4bc8-b0b4-1e431d804011")
+	)
+	(wire
+		(pts
+			(xy 363.22 144.78) (xy 363.22 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cca1659-8c7a-4608-8686-c470f3b64c3c")
 	)
 	(wire
 		(pts
@@ -5977,6 +5972,16 @@
 			(type default)
 		)
 		(uuid "1ebe7f66-9991-4b2b-bf84-c366f1293945")
+	)
+	(wire
+		(pts
+			(xy 363.22 157.48) (xy 363.22 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ed74c67-0082-405f-a748-24ec940d6c8f")
 	)
 	(wire
 		(pts
@@ -6030,6 +6035,16 @@
 	)
 	(wire
 		(pts
+			(xy 339.09 180.34) (xy 358.14 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "201f6588-f9d2-4a57-9560-7e8b7c0f0f3d")
+	)
+	(wire
+		(pts
 			(xy 466.09 86.36) (xy 466.09 96.52)
 		)
 		(stroke
@@ -6050,6 +6065,16 @@
 	)
 	(wire
 		(pts
+			(xy 360.68 170.18) (xy 360.68 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "216b9f01-a880-486a-a1d0-57bbbe2da705")
+	)
+	(wire
+		(pts
 			(xy 58.42 63.5) (xy 83.82 63.5)
 		)
 		(stroke
@@ -6057,16 +6082,6 @@
 			(type default)
 		)
 		(uuid "220c2b9f-cc5c-4467-b7a5-528b07ea5c9a")
-	)
-	(wire
-		(pts
-			(xy 363.22 160.02) (xy 363.22 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2275592b-f338-4275-af7f-ef2c34ea12f3")
 	)
 	(wire
 		(pts
@@ -6170,16 +6185,6 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 156.21) (xy 360.68 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2af2369e-fff0-47dc-8f24-f7e96d905eeb")
-	)
-	(wire
-		(pts
 			(xy 350.52 46.99) (xy 374.65 46.99)
 		)
 		(stroke
@@ -6240,16 +6245,6 @@
 	)
 	(wire
 		(pts
-			(xy 363.22 177.8) (xy 363.22 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "319f404a-628f-4eaa-847f-7be01701fbe2")
-	)
-	(wire
-		(pts
 			(xy 58.42 346.71) (xy 58.42 351.79)
 		)
 		(stroke
@@ -6300,16 +6295,6 @@
 	)
 	(wire
 		(pts
-			(xy 339.09 180.34) (xy 358.14 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "357001fb-a58b-47d3-aefe-5473bc8e26ca")
-	)
-	(wire
-		(pts
 			(xy 143.51 148.59) (xy 153.67 148.59)
 		)
 		(stroke
@@ -6317,6 +6302,16 @@
 			(type default)
 		)
 		(uuid "35859bb2-2a93-4a3b-994c-2fb8c15e3840")
+	)
+	(wire
+		(pts
+			(xy 360.68 154.94) (xy 360.68 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35bb2c64-43f3-499c-93f3-f090ac42b35f")
 	)
 	(wire
 		(pts
@@ -6370,6 +6365,16 @@
 	)
 	(wire
 		(pts
+			(xy 360.68 172.72) (xy 360.68 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3844ac5e-eaf7-412a-af8f-82387df64e57")
+	)
+	(wire
+		(pts
 			(xy 350.52 21.59) (xy 350.52 29.21)
 		)
 		(stroke
@@ -6387,6 +6392,16 @@
 			(type default)
 		)
 		(uuid "3a227e80-4e99-4da2-b911-554c3d184dd4")
+	)
+	(wire
+		(pts
+			(xy 360.68 177.8) (xy 360.68 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a553a51-ee9a-44f9-a0bf-59eb605c0f37")
 	)
 	(wire
 		(pts
@@ -6560,13 +6575,13 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 160.02) (xy 360.68 162.56)
+			(xy 363.22 170.18) (xy 363.22 172.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "43a75448-50f5-4568-b19f-2fff99e24084")
+		(uuid "43c6641f-4b05-437e-9598-4f6440aceff4")
 	)
 	(wire
 		(pts
@@ -6580,13 +6595,13 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 177.8) (xy 360.68 180.34)
+			(xy 363.22 177.8) (xy 363.22 180.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "44cacf07-e23d-434b-bad4-f13aae9f2768")
+		(uuid "4438cdb8-017b-4f71-9b82-48643fbbe174")
 	)
 	(wire
 		(pts
@@ -6650,6 +6665,16 @@
 	)
 	(wire
 		(pts
+			(xy 363.22 162.56) (xy 363.22 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "472ef78e-c00a-4a0d-89b8-d22e71c35cf5")
+	)
+	(wire
+		(pts
 			(xy 91.44 275.59) (xy 92.71 275.59)
 		)
 		(stroke
@@ -6657,26 +6682,6 @@
 			(type default)
 		)
 		(uuid "477ee42a-06cc-49c5-b445-11ecc572105e")
-	)
-	(wire
-		(pts
-			(xy 363.22 152.4) (xy 363.22 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47b3d1fb-04d0-4f69-ad20-57f212d47e5c")
-	)
-	(wire
-		(pts
-			(xy 360.68 156.21) (xy 375.92 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47ccb121-6026-4d47-8d4c-c31b4e947ed5")
 	)
 	(wire
 		(pts
@@ -6730,16 +6735,6 @@
 	)
 	(wire
 		(pts
-			(xy 363.22 154.94) (xy 363.22 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4bcca998-c232-42a4-8763-9035e117994a")
-	)
-	(wire
-		(pts
 			(xy 39.37 54.61) (xy 35.56 54.61)
 		)
 		(stroke
@@ -6770,6 +6765,16 @@
 	)
 	(wire
 		(pts
+			(xy 360.68 147.32) (xy 360.68 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c836ef2-9041-4048-88ee-54d47000c527")
+	)
+	(wire
+		(pts
 			(xy 462.28 114.3) (xy 462.28 109.22)
 		)
 		(stroke
@@ -6787,16 +6792,6 @@
 			(type default)
 		)
 		(uuid "4cdd8c52-784f-4579-a354-e0613c5c7b90")
-	)
-	(wire
-		(pts
-			(xy 360.68 157.48) (xy 360.68 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d2c8d0a-7126-477d-af13-e28898e20511")
 	)
 	(wire
 		(pts
@@ -6950,16 +6945,6 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 176.53) (xy 375.92 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5699eb72-a3ba-4bc6-ad26-8234f5b59892")
-	)
-	(wire
-		(pts
 			(xy 39.37 43.18) (xy 39.37 52.07)
 		)
 		(stroke
@@ -6977,16 +6962,6 @@
 			(type default)
 		)
 		(uuid "57cf5d63-09c9-406a-9b5b-22f30c6a5ac9")
-	)
-	(wire
-		(pts
-			(xy 360.68 144.78) (xy 360.68 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "57e123ed-cd2e-4b6a-a03c-bffc16919d5f")
 	)
 	(wire
 		(pts
@@ -7010,16 +6985,6 @@
 	)
 	(wire
 		(pts
-			(xy 363.22 172.72) (xy 363.22 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "59bbc03b-65b9-4ebf-ba81-f85f3bc79498")
-	)
-	(wire
-		(pts
 			(xy 509.27 308.61) (xy 509.27 313.69)
 		)
 		(stroke
@@ -7027,6 +6992,16 @@
 			(type default)
 		)
 		(uuid "59cea82d-c69f-48a5-ba62-789da913d6b6")
+	)
+	(wire
+		(pts
+			(xy 360.68 171.45) (xy 377.19 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59ffcf35-913d-42de-b0ed-6661b48ef556")
 	)
 	(wire
 		(pts
@@ -7190,6 +7165,16 @@
 	)
 	(wire
 		(pts
+			(xy 363.22 140.97) (xy 363.22 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64445e11-7e18-4dea-b778-bb4d8ca44d67")
+	)
+	(wire
+		(pts
 			(xy 105.41 99.06) (xy 105.41 96.52)
 		)
 		(stroke
@@ -7207,6 +7192,16 @@
 			(type default)
 		)
 		(uuid "64a2ee49-ae28-4742-aa5d-a1b503b4bcec")
+	)
+	(wire
+		(pts
+			(xy 339.09 177.8) (xy 358.14 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64dc3e92-8866-4eb9-9253-622fd9ee6a95")
 	)
 	(wire
 		(pts
@@ -7310,16 +7305,6 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 162.56) (xy 360.68 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69b7b8d9-f6ac-4eeb-bb82-2070e2def167")
-	)
-	(wire
-		(pts
 			(xy 57.15 287.02) (xy 57.15 283.21)
 		)
 		(stroke
@@ -7327,16 +7312,6 @@
 			(type default)
 		)
 		(uuid "6bbd8acb-75b3-449f-a4b9-3be5a4915839")
-	)
-	(wire
-		(pts
-			(xy 339.09 177.8) (xy 358.14 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6bd0d9b2-d447-44fd-aabc-0705dc567c5b")
 	)
 	(wire
 		(pts
@@ -7570,16 +7545,6 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 176.53) (xy 360.68 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "740ca130-0b55-405e-8aad-246d21fcd988")
-	)
-	(wire
-		(pts
 			(xy 50.8 201.93) (xy 50.8 203.2)
 		)
 		(stroke
@@ -7650,16 +7615,6 @@
 	)
 	(wire
 		(pts
-			(xy 363.22 144.78) (xy 363.22 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "76633296-48de-45f4-b5f2-c09bdfb8638c")
-	)
-	(wire
-		(pts
 			(xy 374.65 52.07) (xy 383.54 52.07)
 		)
 		(stroke
@@ -7680,16 +7635,6 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 175.26) (xy 360.68 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "798fe683-2d85-4839-8e5f-20523d81918c")
-	)
-	(wire
-		(pts
 			(xy 105.41 96.52) (xy 118.11 96.52)
 		)
 		(stroke
@@ -7697,16 +7642,6 @@
 			(type default)
 		)
 		(uuid "799f4bc4-535e-4fce-9ce0-70ee63ae6a6f")
-	)
-	(wire
-		(pts
-			(xy 360.68 172.72) (xy 360.68 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "79f8cf88-ace4-4ce4-a2ff-90d5616acb25")
 	)
 	(wire
 		(pts
@@ -7737,16 +7672,6 @@
 			(type default)
 		)
 		(uuid "7c46aa81-ba10-4b84-9907-2063b6b469a1")
-	)
-	(wire
-		(pts
-			(xy 339.09 175.26) (xy 358.14 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c64a9b0-f789-4da3-bcd3-4184e41fd4ee")
 	)
 	(wire
 		(pts
@@ -7907,6 +7832,26 @@
 			(type default)
 		)
 		(uuid "8653b2f9-be85-47b4-a1bc-cc16e1f9834c")
+	)
+	(wire
+		(pts
+			(xy 360.68 152.4) (xy 360.68 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86e06658-f26e-4cc0-82d1-7d322f023a77")
+	)
+	(wire
+		(pts
+			(xy 360.68 162.56) (xy 360.68 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "871a089b-aa0f-4ff5-9e89-c1f26bc47755")
 	)
 	(wire
 		(pts
@@ -8230,6 +8175,16 @@
 	)
 	(wire
 		(pts
+			(xy 360.68 171.45) (xy 360.68 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9430fea6-bd83-4ecb-8242-60f3fa5948d4")
+	)
+	(wire
+		(pts
 			(xy 59.69 132.08) (xy 59.69 137.16)
 		)
 		(stroke
@@ -8247,16 +8202,6 @@
 			(type default)
 		)
 		(uuid "94c23df4-bf70-402b-9385-1962f3eb5c21")
-	)
-	(wire
-		(pts
-			(xy 360.68 139.7) (xy 360.68 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94c8524e-f99b-4ca5-b682-73de1da6ecc5")
 	)
 	(wire
 		(pts
@@ -8290,6 +8235,16 @@
 	)
 	(wire
 		(pts
+			(xy 363.22 167.64) (xy 363.22 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96df9ac6-e45f-4641-9dbc-4b71c2fad5ea")
+	)
+	(wire
+		(pts
 			(xy 66.04 210.82) (xy 66.04 208.28)
 		)
 		(stroke
@@ -8317,6 +8272,26 @@
 			(type dash)
 		)
 		(uuid "9846d0e1-d18a-49ec-90c6-734e50558bbc")
+	)
+	(wire
+		(pts
+			(xy 360.68 167.64) (xy 360.68 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98e137ff-6e2e-4b67-b87f-b71af039322f")
+	)
+	(wire
+		(pts
+			(xy 360.68 151.13) (xy 360.68 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99460848-91ce-4e4e-b0bc-d081bfaea1d3")
 	)
 	(wire
 		(pts
@@ -8387,16 +8362,6 @@
 			(type default)
 		)
 		(uuid "9b7ad929-34fb-4c1d-86bb-b5a7c20fd240")
-	)
-	(wire
-		(pts
-			(xy 363.22 157.48) (xy 363.22 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9bc4d8d4-3c8d-4191-9d48-86dff1fece91")
 	)
 	(wire
 		(pts
@@ -8490,16 +8455,6 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 170.18) (xy 360.68 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f66fd9d-e3ef-40a9-bf81-869998d9d941")
-	)
-	(wire
-		(pts
 			(xy 266.7 48.26) (xy 266.7 43.18)
 		)
 		(stroke
@@ -8580,6 +8535,16 @@
 	)
 	(wire
 		(pts
+			(xy 377.19 152.4) (xy 377.19 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3f65468-368d-4e8c-abc9-11c943e5021d")
+	)
+	(wire
+		(pts
 			(xy 454.66 290.83) (xy 462.28 290.83)
 		)
 		(stroke
@@ -8657,6 +8622,26 @@
 			(type default)
 		)
 		(uuid "a949e6e1-2609-4c69-9bfa-291c1ddc323f")
+	)
+	(wire
+		(pts
+			(xy 377.19 151.13) (xy 360.68 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9b7fcdc-2208-4d1b-b40c-239aa1abe5e0")
+	)
+	(wire
+		(pts
+			(xy 363.22 160.02) (xy 363.22 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa88df38-2a50-4f32-b33f-2bb8b36ad533")
 	)
 	(wire
 		(pts
@@ -8777,16 +8762,6 @@
 			(type default)
 		)
 		(uuid "b0fe892a-d4f0-4abd-9f6b-d212ff2a19f5")
-	)
-	(wire
-		(pts
-			(xy 363.22 167.64) (xy 363.22 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b303c262-f83c-44f4-8577-5b410e55eebf")
 	)
 	(wire
 		(pts
@@ -8930,16 +8905,6 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 152.4) (xy 360.68 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd5a0c65-8284-41e0-b076-5232943a8b83")
-	)
-	(wire
-		(pts
 			(xy 63.5 200.66) (xy 63.5 208.28)
 		)
 		(stroke
@@ -8957,6 +8922,16 @@
 			(type default)
 		)
 		(uuid "be630ae4-ec0b-483c-9fe7-b2500099d0d5")
+	)
+	(wire
+		(pts
+			(xy 360.68 160.02) (xy 360.68 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf7cec4b-b2d5-4878-be85-bc54b9d06de4")
 	)
 	(wire
 		(pts
@@ -9060,6 +9035,16 @@
 	)
 	(wire
 		(pts
+			(xy 360.68 157.48) (xy 360.68 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4b75bc5-e721-44cb-b97d-19be37a59ddd")
+	)
+	(wire
+		(pts
 			(xy 57.15 322.58) (xy 64.77 322.58)
 		)
 		(stroke
@@ -9080,6 +9065,16 @@
 	)
 	(wire
 		(pts
+			(xy 339.09 170.18) (xy 358.14 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c77bc1c4-4f2d-44aa-b106-99c8354e70be")
+	)
+	(wire
+		(pts
 			(xy 135.89 143.51) (xy 135.89 148.59)
 		)
 		(stroke
@@ -9090,16 +9085,6 @@
 	)
 	(wire
 		(pts
-			(xy 339.09 170.18) (xy 358.14 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c8bbdb9e-09c8-4540-a72c-aeafb76e47db")
-	)
-	(wire
-		(pts
 			(xy 490.22 182.88) (xy 462.28 182.88)
 		)
 		(stroke
@@ -9107,16 +9092,6 @@
 			(type default)
 		)
 		(uuid "caefc687-5fa0-462d-be35-7c6662bf8714")
-	)
-	(wire
-		(pts
-			(xy 363.22 162.56) (xy 363.22 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb11fbd7-e4bf-4962-8da6-98e312d17839")
 	)
 	(wire
 		(pts
@@ -9300,6 +9275,16 @@
 	)
 	(wire
 		(pts
+			(xy 363.22 172.72) (xy 363.22 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6639640-37e3-4359-a951-b7ce1b104c17")
+	)
+	(wire
+		(pts
 			(xy 58.42 364.49) (xy 66.04 364.49)
 		)
 		(stroke
@@ -9327,6 +9312,16 @@
 			(type default)
 		)
 		(uuid "d72febc6-55c5-4ffa-aabe-f034bae29ecf")
+	)
+	(wire
+		(pts
+			(xy 363.22 154.94) (xy 363.22 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7a41eec-e1b4-4af3-a2f8-ca0a02bdc02c")
 	)
 	(wire
 		(pts
@@ -9400,16 +9395,6 @@
 	)
 	(wire
 		(pts
-			(xy 363.22 170.18) (xy 363.22 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd082752-1a55-42a6-9e48-df5e3054509b")
-	)
-	(wire
-		(pts
 			(xy 58.42 398.78) (xy 58.42 405.13)
 		)
 		(stroke
@@ -9430,6 +9415,16 @@
 	)
 	(wire
 		(pts
+			(xy 363.22 147.32) (xy 363.22 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de9397aa-8ed2-4455-ae17-55ffef630e19")
+	)
+	(wire
+		(pts
 			(xy 462.28 308.61) (xy 462.28 303.53)
 		)
 		(stroke
@@ -9447,6 +9442,16 @@
 			(type default)
 		)
 		(uuid "dedf56be-9899-4359-8215-903c95bb6fe6")
+	)
+	(wire
+		(pts
+			(xy 360.68 149.86) (xy 360.68 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "def84519-22fa-4c3d-91a3-31d6ff4302c6")
 	)
 	(wire
 		(pts
@@ -9560,6 +9565,16 @@
 	)
 	(wire
 		(pts
+			(xy 360.68 144.78) (xy 360.68 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4322d2c-445c-4c2f-9e93-29fc9d408aaf")
+	)
+	(wire
+		(pts
 			(xy 77.47 317.5) (xy 92.71 317.5)
 		)
 		(stroke
@@ -9597,16 +9612,6 @@
 			(type default)
 		)
 		(uuid "e6df1771-8758-4ae1-bf3a-1cd56a46b786")
-	)
-	(wire
-		(pts
-			(xy 363.22 147.32) (xy 363.22 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e87587df-1730-4bee-9164-012dd6f69217")
 	)
 	(wire
 		(pts
@@ -9697,6 +9702,16 @@
 			(type default)
 		)
 		(uuid "ec7418b8-92a6-4bb7-8a32-baac17df96d4")
+	)
+	(wire
+		(pts
+			(xy 363.22 175.26) (xy 363.22 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecc39119-f153-4f55-b85e-d5f1411840a4")
 	)
 	(wire
 		(pts
@@ -9810,16 +9825,6 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 154.94) (xy 360.68 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f30bd5af-89b2-4888-bb03-b8361aac37b1")
-	)
-	(wire
-		(pts
 			(xy 266.7 156.21) (xy 275.59 156.21)
 		)
 		(stroke
@@ -9830,13 +9835,13 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 167.64) (xy 360.68 170.18)
+			(xy 363.22 152.4) (xy 363.22 154.94)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f3d22d02-9628-4604-b9fb-776515a3831e")
+		(uuid "f4717c23-9f91-4001-8d9e-274282f1ccea")
 	)
 	(wire
 		(pts
@@ -9940,6 +9945,26 @@
 	)
 	(wire
 		(pts
+			(xy 339.09 175.26) (xy 358.14 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fce5978c-94fe-4137-8e36-3ae93201230a")
+	)
+	(wire
+		(pts
+			(xy 339.09 172.72) (xy 358.14 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcfa02ec-4381-4ece-96cc-a8f488a5d51a")
+	)
+	(wire
+		(pts
 			(xy 361.95 39.37) (xy 374.65 39.37)
 		)
 		(stroke
@@ -9967,6 +9992,16 @@
 			(type default)
 		)
 		(uuid "fd721b65-467c-4c39-ac6f-0161ef305139")
+	)
+	(wire
+		(pts
+			(xy 360.68 175.26) (xy 360.68 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd91badf-1a46-4456-bc81-f5e69918e270")
 	)
 	(wire
 		(pts
@@ -10007,6 +10042,16 @@
 			(type default)
 		)
 		(uuid "fee9e310-e1e0-4f0d-8379-4ae1a1faab88")
+	)
+	(wire
+		(pts
+			(xy 363.22 149.86) (xy 363.22 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff05f510-4b1c-4bf2-b30e-d6a36deac137")
 	)
 	(wire
 		(pts
@@ -10778,9 +10823,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x03_Pin")
-		(at 360.68 157.48 270)
-		(mirror x)
+		(lib_id "Mechanical:MountingHole")
+		(at 175.26 379.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10789,9 +10833,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "0549f34a-2492-4e27-b5b9-dd9c68989231")
-		(property "Reference" "J11"
-			(at 360.68 160.02 90)
+		(uuid "036b1b83-dd4e-4586-9222-86c0a3c14668")
+		(property "Reference" "H1"
+			(at 177.8 378.4599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 177.8 380.9999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 175.26 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10801,7 +10867,51 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Datasheet" ""
+			(at 175.26 379.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 175.26 379.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "CB_REV_C"
+				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x03_Pin")
+		(at 360.68 160.02 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "06aa9204-0120-4e1d-947f-4a6a8ed0f6f3")
+		(property "Reference" "S7"
 			(at 360.68 162.56 90)
 			(hide yes)
 			(show_name no)
@@ -10812,8 +10922,19 @@
 				)
 			)
 		)
+		(property "Value" "Conn_01x03_Pin"
+			(at 360.68 165.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 360.68 157.48 0)
+			(at 360.68 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10824,7 +10945,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 360.68 157.48 0)
+			(at 360.68 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10835,7 +10956,18 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 360.68 157.48 0)
+			(at 360.68 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label" "S?"
+			(at 360.68 160.02 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10846,18 +10978,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "fb061a9a-a96c-47fa-b2fb-bad7c4409b49")
-		)
-		(pin "2"
-			(uuid "74da9220-7a7f-4ab2-a1c5-1ff8593e1e19")
+			(uuid "a308df1a-53fc-4692-b958-9752e527df5c")
 		)
 		(pin "3"
-			(uuid "4d2fa54f-2073-4602-808a-5e40ff93d27c")
+			(uuid "48efc316-9a7e-4033-aeb3-23bc99d5512b")
+		)
+		(pin "2"
+			(uuid "c3904a49-7a8d-48ce-af42-3614053e8cb2")
 		)
 		(instances
 			(project "CB_REV_C"
 				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
-					(reference "J11")
+					(reference "S7")
 					(unit 1)
 				)
 			)
@@ -10865,7 +10997,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
-		(at 360.68 152.4 270)
+		(at 360.68 170.18 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -10875,9 +11007,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "05ac65a0-b42a-48bc-9db7-4c08c6daf398")
-		(property "Reference" "J9"
-			(at 360.68 154.94 90)
+		(uuid "0b12aac7-ca56-4442-a024-ad58d22aef65")
+		(property "Reference" "S10"
+			(at 360.68 172.72 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10888,7 +11020,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03_Pin"
-			(at 360.68 157.48 90)
+			(at 360.68 175.26 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10899,7 +11031,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 360.68 152.4 0)
+			(at 360.68 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10910,7 +11042,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 360.68 152.4 0)
+			(at 360.68 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10921,7 +11053,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 360.68 152.4 0)
+			(at 360.68 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10931,19 +11063,30 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "16542da4-ca47-4de0-b26a-efd1976479af")
+		(property "Label" "S?"
+			(at 360.68 170.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
-			(uuid "3a1dfe58-60e3-4acd-a5d6-ce985cab677e")
+			(uuid "36ffcd6a-7119-40d1-b632-d863696d3f9f")
 		)
 		(pin "3"
-			(uuid "61f11b44-8eda-40d5-b6c9-39967a75619c")
+			(uuid "f7cd30cf-bc71-400d-b282-9ad79e4e754d")
+		)
+		(pin "1"
+			(uuid "6c4a795a-aeb3-4ca1-b41a-b7137121e1ec")
 		)
 		(instances
 			(project "CB_REV_C"
 				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
-					(reference "J9")
+					(reference "S10")
 					(unit 1)
 				)
 			)
@@ -11006,17 +11149,6 @@
 			)
 		)
 		(property "Description" "Generic connectable mounting pin connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 509.27 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" "BM06B-GHS-TB"
 			(at 509.27 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -11139,6 +11271,103 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x03_Pin")
+		(at 360.68 175.26 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "116efdeb-1801-4a9c-93b6-fbcecf87e79f")
+		(property "Reference" "S12"
+			(at 360.68 177.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03_Pin"
+			(at 360.68 180.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 360.68 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated"
+			(at 360.68 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label" "S?"
+			(at 360.68 175.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3b3c9f5b-e4e0-4bbb-b097-422a3e8d8918")
+		)
+		(pin "1"
+			(uuid "8e724646-f1c4-4fd1-a1c1-26c7daaa637e")
+		)
+		(pin "3"
+			(uuid "2633c1f1-a6b6-4b4c-b2ff-8157fda1275b")
+		)
+		(instances
+			(project "CB_REV_C"
+				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
+					(reference "S12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 41.91 303.53 0)
 		(unit 1)
@@ -11250,7 +11479,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 261.62 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -11261,7 +11490,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
 			(at 266.7 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -11272,7 +11501,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "400W unidirectional Transient Voltage Suppressor, 5.0Vr, SMA(DO-214AC)"
 			(at 266.7 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -11457,7 +11686,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 375.92 180.34 0)
+		(at 377.19 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11468,7 +11697,7 @@
 		(fields_autoplaced yes)
 		(uuid "1c09d23c-c07c-44fe-a655-d78caa271784")
 		(property "Reference" "C26"
-			(at 379.73 179.0699 0)
+			(at 381 173.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11479,7 +11708,7 @@
 			)
 		)
 		(property "Value" "100nf"
-			(at 379.73 181.6099 0)
+			(at 381 176.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11490,7 +11719,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 376.8852 184.15 0)
+			(at 378.1552 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11501,7 +11730,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 375.92 180.34 0)
+			(at 377.19 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11511,8 +11740,8 @@
 				)
 			)
 		)
-		(property "Description" "CC0603KRX7R8BB104"
-			(at 375.92 180.34 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 377.19 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11760,17 +11989,6 @@
 				)
 			)
 		)
-		(property "MP" "BM04B-GHS-TB"
-			(at 299.72 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "265bef08-df01-49e1-950e-d0e9044f7788")
 		)
@@ -11878,7 +12096,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 375.92 160.02 0)
+		(at 377.19 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11889,7 +12107,7 @@
 		(fields_autoplaced yes)
 		(uuid "26dc7c89-7afd-4159-929b-652cade23cd4")
 		(property "Reference" "C25"
-			(at 379.73 158.7499 0)
+			(at 381 154.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11900,7 +12118,7 @@
 			)
 		)
 		(property "Value" "100nf"
-			(at 379.73 161.2899 0)
+			(at 381 157.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11911,7 +12129,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 376.8852 163.83 0)
+			(at 378.1552 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11922,7 +12140,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 375.92 160.02 0)
+			(at 377.19 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11932,8 +12150,8 @@
 				)
 			)
 		)
-		(property "Description" "CC0603KRX7R8BB104"
-			(at 375.92 160.02 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 377.19 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12013,7 +12231,7 @@
 				)
 			)
 		)
-		(property "Description" "CC0603KRX7R8BB104"
+		(property "Description" "Unpolarized capacitor"
 			(at 58.42 394.97 0)
 			(hide yes)
 			(show_name no)
@@ -12172,7 +12390,7 @@
 				)
 			)
 		)
-		(property "Description" "CC0603KRX7R8BB104"
+		(property "Description" "Unpolarized capacitor"
 			(at 454.66 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -12256,17 +12474,6 @@
 		)
 		(property "Description" "Bidirectional transient-voltage-suppression diode"
 			(at 59.69 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" ""
-			(at 59.69 140.97 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12370,178 +12577,6 @@
 			(project "CB_REV_C"
 				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
 					(reference "U3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x03_Pin")
-		(at 360.68 185.42 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "31bfdfc6-2289-47fb-96c8-0830afb79004")
-		(property "Reference" "J21"
-			(at 360.68 187.96 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x03_Pin"
-			(at 360.68 190.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 360.68 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 360.68 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 360.68 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c1559ee9-0fbe-4c4b-8be7-f528f9536699")
-		)
-		(pin "2"
-			(uuid "72ed91e6-fcc0-4465-bf2c-0526b9c11c98")
-		)
-		(pin "3"
-			(uuid "e9941039-e800-4ba3-b76b-33e38aceb1ae")
-		)
-		(instances
-			(project "CB_REV_C"
-				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
-					(reference "J21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x03_Pin")
-		(at 360.68 165.1 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "31cdf208-c7bf-4fab-9425-5a21a3c90ec7")
-		(property "Reference" "J14"
-			(at 360.68 167.64 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x03_Pin"
-			(at 360.68 170.18 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 360.68 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 360.68 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 360.68 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "650716a4-af51-4126-99e0-98e787d8d734")
-		)
-		(pin "2"
-			(uuid "a3c8ffda-a803-4183-b6e9-37a114455c00")
-		)
-		(pin "3"
-			(uuid "5f1a17a0-2137-4141-bc14-a362994e8164")
-		)
-		(instances
-			(project "CB_REV_C"
-				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
-					(reference "J14")
 					(unit 1)
 				)
 			)
@@ -12977,7 +13012,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 345.44 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -12988,7 +13023,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
 			(at 350.52 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -12999,7 +13034,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "400W unidirectional Transient Voltage Suppressor, 5.0Vr, SMA(DO-214AC)"
 			(at 350.52 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -13215,7 +13250,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 457.2 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -13226,7 +13261,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
 			(at 462.28 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -13237,7 +13272,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "400W unidirectional Transient Voltage Suppressor, 5.0Vr, SMA(DO-214AC)"
 			(at 462.28 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -13318,7 +13353,7 @@
 				)
 			)
 		)
-		(property "Description" "CC0603KRX7R8BB104"
+		(property "Description" "Unpolarized capacitor"
 			(at 143.51 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -13400,7 +13435,7 @@
 				)
 			)
 		)
-		(property "Description" "CC0603KRX7R8BB104"
+		(property "Description" "Unpolarized capacitor"
 			(at 71.12 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -13500,6 +13535,82 @@
 			(project "CB_REV_C"
 				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
 					(reference "J30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 193.04 384.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "49a6b33b-49c4-42b7-9f32-2d38b7e29d71")
+		(property "Reference" "H4"
+			(at 195.58 383.5399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 195.58 386.0799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 193.04 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 193.04 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "CB_REV_C"
+				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
+					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -13639,7 +13750,7 @@
 				)
 			)
 		)
-		(property "Description" "CC0603KRX7R8BB104"
+		(property "Description" "Unpolarized capacitor"
 			(at 461.01 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -13699,7 +13810,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 60.96 396.24 0)
 			(hide yes)
 			(show_name no)
@@ -13710,7 +13821,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
 			(at 66.04 394.97 0)
 			(hide yes)
 			(show_name no)
@@ -13721,7 +13832,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "400W unidirectional Transient Voltage Suppressor, 5.0Vr, SMA(DO-214AC)"
 			(at 66.04 396.24 0)
 			(hide yes)
 			(show_name no)
@@ -13802,7 +13913,7 @@
 				)
 			)
 		)
-		(property "Description" "CC0603KRX7R8BB104"
+		(property "Description" "Unpolarized capacitor"
 			(at 454.66 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -13967,17 +14078,6 @@
 			)
 		)
 		(property "Description" "Generic connectable mounting pin connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 495.3 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" "BM06B-GHS-TB"
 			(at 495.3 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -14335,7 +14435,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 375.92 163.83 0)
+		(at 377.19 160.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14346,7 +14446,7 @@
 		(fields_autoplaced yes)
 		(uuid "56321002-0510-40a2-ad8c-a3aa5497ce29")
 		(property "Reference" "#PWR082"
-			(at 375.92 170.18 0)
+			(at 377.19 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14357,7 +14457,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 375.92 168.91 0)
+			(at 377.19 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14367,7 +14467,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 375.92 163.83 0)
+			(at 377.19 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14378,7 +14478,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 375.92 163.83 0)
+			(at 377.19 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14389,7 +14489,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 375.92 163.83 0)
+			(at 377.19 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14571,92 +14671,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x03_Pin")
-		(at 360.68 162.56 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5cadef56-e2e1-415f-ad1a-e55e5cc4f146")
-		(property "Reference" "J13"
-			(at 360.68 165.1 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x03_Pin"
-			(at 360.68 167.64 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 360.68 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 360.68 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 360.68 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9354e785-1bcc-443f-951c-4e439902fdd2")
-		)
-		(pin "2"
-			(uuid "3c1e13f0-99e3-4684-a97b-15b11cdacfab")
-		)
-		(pin "3"
-			(uuid "f3399654-2164-4c17-a5fc-a51750fd4173")
-		)
-		(instances
-			(project "CB_REV_C"
-				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
-					(reference "J13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Diode:SMAJ5.0A")
 		(at 64.77 274.32 270)
 		(unit 1)
@@ -14690,7 +14704,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 59.69 274.32 0)
 			(hide yes)
 			(show_name no)
@@ -14701,7 +14715,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
 			(at 64.77 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -14712,7 +14726,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "400W unidirectional Transient Voltage Suppressor, 5.0Vr, SMA(DO-214AC)"
 			(at 64.77 274.32 0)
 			(hide yes)
 			(show_name no)
@@ -14793,7 +14807,7 @@
 				)
 			)
 		)
-		(property "Description" "CC0603KRX7R8BB104"
+		(property "Description" "Unpolarized capacitor"
 			(at 67.31 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -14814,6 +14828,82 @@
 			(project "CB_REV_C"
 				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
 					(reference "C39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 175.26 384.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5dc82abd-f3b2-4db2-b330-5924c2398010")
+		(property "Reference" "H2"
+			(at 177.8 383.5399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 177.8 386.0799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 175.26 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 175.26 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "CB_REV_C"
+				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -14886,17 +14976,6 @@
 				)
 			)
 		)
-		(property "MP" "25ZLH470MEFC10X12.5"
-			(at 45.72 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "8ba0e24b-d60f-46c2-ae3e-14ce085abede")
 		)
@@ -14907,92 +14986,6 @@
 			(project "CB_REV_C"
 				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
 					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x03_Pin")
-		(at 360.68 175.26 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5ee5ff27-39e3-4360-bbfb-e8b0de4eb2c5")
-		(property "Reference" "J17"
-			(at 360.68 177.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x03_Pin"
-			(at 360.68 180.34 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 360.68 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 360.68 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 360.68 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fe83c271-bfaa-4a7c-a44a-d5da2dcd9a11")
-		)
-		(pin "2"
-			(uuid "be038a2a-9b6e-4d46-b4e0-e52015262422")
-		)
-		(pin "3"
-			(uuid "8a5ca926-0991-4983-9dfa-8677b3f0b09c")
-		)
-		(instances
-			(project "CB_REV_C"
-				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
-					(reference "J17")
 					(unit 1)
 				)
 			)
@@ -15053,7 +15046,7 @@
 				)
 			)
 		)
-		(property "Description" "CC0603KRX7R8BB104"
+		(property "Description" "Unpolarized capacitor"
 			(at 454.66 298.45 0)
 			(hide yes)
 			(show_name no)
@@ -15194,7 +15187,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 457.2 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -15205,7 +15198,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
 			(at 462.28 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -15216,7 +15209,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "400W unidirectional Transient Voltage Suppressor, 5.0Vr, SMA(DO-214AC)"
 			(at 462.28 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -15237,92 +15230,6 @@
 			(project "CB_REV_C"
 				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
 					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x03_Pin")
-		(at 360.68 149.86 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6939114f-d691-46f9-80a2-7594e50a9d15")
-		(property "Reference" "J8"
-			(at 360.68 152.4 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x03_Pin"
-			(at 360.68 154.94 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 360.68 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 360.68 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 360.68 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dae9b204-5013-454a-89ea-8b07b5606fd8")
-		)
-		(pin "2"
-			(uuid "b452ad8d-2579-4ca4-9306-aeb031044bd8")
-		)
-		(pin "3"
-			(uuid "d2bab14a-b27b-4b4f-8a07-0858bc44d550")
-		)
-		(instances
-			(project "CB_REV_C"
-				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
-					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -15410,6 +15317,103 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x03_Pin")
+		(at 360.68 172.72 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6b053139-8171-4486-ab6c-39c6b58ae87a")
+		(property "Reference" "S11"
+			(at 360.68 175.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03_Pin"
+			(at 360.68 177.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 360.68 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated"
+			(at 360.68 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label" "S?"
+			(at 360.68 172.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "3a08269a-31b4-4de9-99d1-229a4c9a8ca5")
+		)
+		(pin "2"
+			(uuid "525b5508-a4ef-4fd6-8ae4-b29c9f7e098b")
+		)
+		(pin "1"
+			(uuid "315ed37a-1d30-4e96-835c-d6e64dcae6a0")
+		)
+		(instances
+			(project "CB_REV_C"
+				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
+					(reference "S11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:SMAJ5.0A")
 		(at 66.04 355.6 270)
 		(unit 1)
@@ -15443,7 +15447,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 60.96 355.6 0)
 			(hide yes)
 			(show_name no)
@@ -15454,7 +15458,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
 			(at 66.04 354.33 0)
 			(hide yes)
 			(show_name no)
@@ -15465,7 +15469,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "400W unidirectional Transient Voltage Suppressor, 5.0Vr, SMA(DO-214AC)"
 			(at 66.04 355.6 0)
 			(hide yes)
 			(show_name no)
@@ -15564,6 +15568,103 @@
 			(project "CB_REV_C"
 				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
 					(reference "#PWR079")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x03_Pin")
+		(at 360.68 149.86 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ea9bb4b-638d-4b89-b513-398382202d7a")
+		(property "Reference" "S3"
+			(at 360.68 152.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03_Pin"
+			(at 360.68 154.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 360.68 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated"
+			(at 360.68 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label" "S?"
+			(at 360.68 149.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "98e35d90-b48c-40fb-9f7a-20af01023a98")
+		)
+		(pin "2"
+			(uuid "542cdf88-1175-400e-b1a3-ad0b1e62b3b6")
+		)
+		(pin "3"
+			(uuid "9a362ba4-6ec1-409d-812e-9c30e272bc0d")
+		)
+		(instances
+			(project "CB_REV_C"
+				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
+					(reference "S3")
 					(unit 1)
 				)
 			)
@@ -15718,17 +15819,6 @@
 				)
 			)
 		)
-		(property "MP" "BM04B-GHS-TB"
-			(at 509.27 298.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "2ef14772-2e4a-4967-92aa-aa1d665d2256")
 		)
@@ -15808,7 +15898,7 @@
 				)
 			)
 		)
-		(property "Description" "CC0603KRX7R8BB104"
+		(property "Description" "Unpolarized capacitor"
 			(at 454.66 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -15889,7 +15979,7 @@
 				)
 			)
 		)
-		(property "Description" "CC0603KRX7R8BB104"
+		(property "Description" "Unpolarized capacitor"
 			(at 454.66 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -15972,29 +16062,6 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 58.42 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "Normal Ass resisitor"
-			(at 60.96 50.7999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.1588)
-				)
-				(justify left)
-			)
-		)
-		(property "MP" "RC0603FR-0747KL"
 			(at 58.42 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -16132,7 +16199,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 457.2 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -16143,7 +16210,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
 			(at 462.28 298.45 0)
 			(hide yes)
 			(show_name no)
@@ -16154,7 +16221,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "400W unidirectional Transient Voltage Suppressor, 5.0Vr, SMA(DO-214AC)"
 			(at 462.28 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -16237,17 +16304,6 @@
 			)
 		)
 		(property "Description" "Generic connectable mounting pin connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 383.54 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" "BM04B-GHS-TB"
 			(at 383.54 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -16446,178 +16502,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x03_Pin")
-		(at 360.68 177.8 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7e6b3e3d-c609-4975-80c2-3c830acc370a")
-		(property "Reference" "J18"
-			(at 360.68 180.34 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x03_Pin"
-			(at 360.68 182.88 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 360.68 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 360.68 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 360.68 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4ec3ca59-2a7b-4c98-8c2e-1e3825873a82")
-		)
-		(pin "2"
-			(uuid "0657fe78-28dd-49da-9485-0eca0b3fcdc9")
-		)
-		(pin "3"
-			(uuid "3aba7bc9-d6ca-4a42-b94b-8bac22a480f2")
-		)
-		(instances
-			(project "CB_REV_C"
-				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
-					(reference "J18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x03_Pin")
-		(at 360.68 172.72 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7f627797-ba54-44ef-86cb-1a58ce123b05")
-		(property "Reference" "J16"
-			(at 360.68 175.26 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x03_Pin"
-			(at 360.68 177.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 360.68 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 360.68 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 360.68 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c6e512fc-65a0-4d56-b227-70c0d0084691")
-		)
-		(pin "2"
-			(uuid "6bec121e-34f7-49c6-84e0-15590a7b7219")
-		)
-		(pin "3"
-			(uuid "89c1f935-9089-437b-9a49-e1971ad27800")
-		)
-		(instances
-			(project "CB_REV_C"
-				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
-					(reference "J16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:D_TVS")
 		(at 46.99 102.87 270)
 		(mirror x)
@@ -16675,17 +16559,6 @@
 		)
 		(property "Description" "Bidirectional transient-voltage-suppression diode"
 			(at 46.99 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" ""
-			(at 46.99 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16767,17 +16640,6 @@
 			)
 		)
 		(property "Description" "Generic connectable mounting pin connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 97.79 278.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" "BM04B-GHS-TB"
 			(at 97.79 278.13 0)
 			(hide yes)
 			(show_name no)
@@ -16970,6 +16832,103 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x03_Pin")
+		(at 360.68 157.48 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "868b49ed-71a9-4dd2-bb54-a5e445e5d0b2")
+		(property "Reference" "S6"
+			(at 360.68 160.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03_Pin"
+			(at 360.68 162.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 360.68 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated"
+			(at 360.68 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label" "S?"
+			(at 360.68 157.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f764e905-6af7-4323-bd8c-b563e1fa42e1")
+		)
+		(pin "2"
+			(uuid "e937bebb-e38c-46ba-afb0-3adf393327cd")
+		)
+		(pin "3"
+			(uuid "235053a2-eb19-4f74-9d9b-9df1072dbd93")
+		)
+		(instances
+			(project "CB_REV_C"
+				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
+					(reference "S6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "LMZ12008TZ:LMZ12008TZ_NOPB")
 		(at 66.04 195.58 0)
 		(unit 1)
@@ -17000,7 +16959,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PART_Footprints:TZA11A"
+		(property "Footprint" "TZA11A"
 			(at 66.04 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -17075,6 +17034,103 @@
 			(project "CB_REV_C"
 				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
 					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x03_Pin")
+		(at 360.68 177.8 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "87388542-44b8-45e7-b071-9d66fee0e67a")
+		(property "Reference" "S13"
+			(at 360.68 180.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03_Pin"
+			(at 360.68 182.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 360.68 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated"
+			(at 360.68 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label" "S?"
+			(at 360.68 177.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a6a218e2-e657-4012-9258-9dfdf2a83d1e")
+		)
+		(pin "3"
+			(uuid "f5ae4b27-fb16-48b4-b74a-86792206fbf9")
+		)
+		(pin "1"
+			(uuid "d71ae841-4c49-40f7-bb12-a2a5fddfe9b0")
+		)
+		(instances
+			(project "CB_REV_C"
+				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
+					(reference "S13")
 					(unit 1)
 				)
 			)
@@ -17310,17 +17366,6 @@
 				)
 			)
 		)
-		(property "MP" ""
-			(at 135.89 139.7 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "a6f247ab-3ca8-49ac-a236-2c8aa51b8d74")
 		)
@@ -17338,7 +17383,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 375.92 184.15 0)
+		(at 377.19 179.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17349,7 +17394,7 @@
 		(fields_autoplaced yes)
 		(uuid "8deec8c5-3c17-41bf-963e-f3dbbc79554c")
 		(property "Reference" "#PWR083"
-			(at 375.92 190.5 0)
+			(at 377.19 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17360,7 +17405,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 375.92 189.23 0)
+			(at 377.19 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17370,7 +17415,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 375.92 184.15 0)
+			(at 377.19 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17381,7 +17426,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 375.92 184.15 0)
+			(at 377.19 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17392,7 +17437,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 375.92 184.15 0)
+			(at 377.19 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17783,7 +17828,7 @@
 				)
 			)
 		)
-		(property "Description" "CC0603KRX7R8BB104"
+		(property "Description" "Unpolarized capacitor"
 			(at 57.15 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -18111,17 +18156,6 @@
 				)
 			)
 		)
-		(property "MP" "RC0603JR-0782KL"
-			(at 58.42 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "2c8bad3c-3a00-45f3-bf04-672fc0c9b178")
 		)
@@ -18132,6 +18166,103 @@
 			(project "CB_REV_C"
 				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
 					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x03_Pin")
+		(at 360.68 144.78 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a27b8b1c-d757-44f7-a68d-157db091abb2")
+		(property "Reference" "S1"
+			(at 360.68 147.32 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03_Pin"
+			(at 360.68 149.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 360.68 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated"
+			(at 360.68 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label" "S?"
+			(at 360.68 144.78 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "fedf476a-30b3-4385-864d-b193a2834246")
+		)
+		(pin "3"
+			(uuid "b7867b14-add5-48a5-bbe3-3b14addd356c")
+		)
+		(pin "1"
+			(uuid "830c0643-f6fa-4de4-8910-d92af5a5e9e9")
+		)
+		(instances
+			(project "CB_REV_C"
+				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
+					(reference "S1")
 					(unit 1)
 				)
 			)
@@ -18211,6 +18342,82 @@
 			(project "CB_REV_C"
 				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
 					(reference "#PWR067")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 193.04 379.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a3f164d9-0634-46de-916d-3bd87955f4d0")
+		(property "Reference" "H3"
+			(at 195.58 378.4599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 195.58 380.9999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 193.04 379.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 379.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 193.04 379.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "CB_REV_C"
+				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -18597,17 +18804,6 @@
 				)
 			)
 		)
-		(property "MP" "INA138NA/3K"
-			(at 113.03 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "3"
 			(uuid "094cb6a2-1c5d-4b74-a5d7-8f98ff7d2346")
 		)
@@ -18765,7 +18961,7 @@
 				)
 			)
 		)
-		(property "Description" "CC0603KRX7R8BB104"
+		(property "Description" "Unpolarized capacitor"
 			(at 342.9 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -18848,17 +19044,6 @@
 			)
 		)
 		(property "Description" "Generic connectable mounting pin connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 99.06 400.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" "BM04B-GHS-TB"
 			(at 99.06 400.05 0)
 			(hide yes)
 			(show_name no)
@@ -19165,7 +19350,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 59.69 313.69 0)
 			(hide yes)
 			(show_name no)
@@ -19176,7 +19361,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
 			(at 64.77 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -19187,7 +19372,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "400W unidirectional Transient Voltage Suppressor, 5.0Vr, SMA(DO-214AC)"
 			(at 64.77 313.69 0)
 			(hide yes)
 			(show_name no)
@@ -19208,92 +19393,6 @@
 			(project "CB_REV_C"
 				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
 					(reference "D13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x03_Pin")
-		(at 360.68 154.94 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "be346dfd-dabd-4337-9733-1c34ed6eb1b2")
-		(property "Reference" "J10"
-			(at 360.68 157.48 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x03_Pin"
-			(at 360.68 160.02 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 360.68 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 360.68 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 360.68 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e24c59d4-859e-4847-a40c-00f009656b61")
-		)
-		(pin "2"
-			(uuid "ea91fc24-3d2e-4917-8d96-ec45ccbf9a28")
-		)
-		(pin "3"
-			(uuid "c970a991-b082-41f5-a2cf-ca2c6ce19388")
-		)
-		(instances
-			(project "CB_REV_C"
-				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
-					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -19435,17 +19534,6 @@
 		)
 		(property "Description" "Bidirectional transient-voltage-suppression diode"
 			(at 93.98 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" ""
-			(at 93.98 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19618,17 +19706,6 @@
 				)
 			)
 		)
-		(property "MP" "BM04B-GHS-TB"
-			(at 97.79 317.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "332ece3d-ab15-4c25-a0cb-5697ff182de3")
 		)
@@ -19708,7 +19785,7 @@
 				)
 			)
 		)
-		(property "Description" "CC0603KRX7R8BB104"
+		(property "Description" "Unpolarized capacitor"
 			(at 57.15 312.42 0)
 			(hide yes)
 			(show_name no)
@@ -19847,7 +19924,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 457.2 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -19858,7 +19935,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
 			(at 462.28 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -19869,7 +19946,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "400W unidirectional Transient Voltage Suppressor, 5.0Vr, SMA(DO-214AC)"
 			(at 462.28 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -19960,17 +20037,6 @@
 				)
 			)
 		)
-		(property "PurchaseLink" "https://www.tme.com/us/en-us/details/xt60pt-m/dc-power-connectors/amass/"
-			(at 29.21 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "fc792577-d582-4b41-964a-e1b5f43e9a82")
 		)
@@ -20042,7 +20108,7 @@
 				)
 			)
 		)
-		(property "Description" "CC0603KRX7R8BB104"
+		(property "Description" "Unpolarized capacitor"
 			(at 118.11 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -20063,92 +20129,6 @@
 			(project "CB_REV_C"
 				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
 					(reference "C21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x03_Pin")
-		(at 360.68 167.64 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c8a49608-19e5-41b3-a381-3501ac65d6cc")
-		(property "Reference" "J15"
-			(at 360.68 170.18 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x03_Pin"
-			(at 360.68 172.72 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 360.68 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 360.68 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 360.68 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0ef710a6-ea87-4045-a293-66107a2d1d7d")
-		)
-		(pin "2"
-			(uuid "f03e5ae9-da34-484a-a9ba-ee08c4c4ccda")
-		)
-		(pin "3"
-			(uuid "0e881f70-fca3-44e2-a958-5ca5e28bd664")
-		)
-		(instances
-			(project "CB_REV_C"
-				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
-					(reference "J15")
 					(unit 1)
 				)
 			)
@@ -20291,7 +20271,7 @@
 				)
 			)
 		)
-		(property "Description" "CC0603KRX7R8BB104"
+		(property "Description" "Unpolarized capacitor"
 			(at 58.42 355.6 0)
 			(hide yes)
 			(show_name no)
@@ -20558,92 +20538,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x03_Pin")
-		(at 360.68 160.02 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d6e306fa-80c6-475c-be94-06159f8d0807")
-		(property "Reference" "J12"
-			(at 360.68 162.56 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x03_Pin"
-			(at 360.68 165.1 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 360.68 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 360.68 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 360.68 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5633533d-6391-4d72-8de6-fc1dbfe6a642")
-		)
-		(pin "2"
-			(uuid "75bc4355-3812-4eac-842d-a251a2900e26")
-		)
-		(pin "3"
-			(uuid "9f6721b0-9170-42da-80b2-b11b4421aead")
-		)
-		(instances
-			(project "CB_REV_C"
-				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
-					(reference "J12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+BATT")
 		(at 30.48 93.98 0)
 		(unit 1)
@@ -20866,17 +20760,6 @@
 				)
 			)
 		)
-		(property "MP" "BM04B-GHS-TB"
-			(at 501.65 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "0539d9c8-df9c-47d6-aff0-baa062237a39")
 		)
@@ -20956,7 +20839,7 @@
 				)
 			)
 		)
-		(property "Description" "CC0603KRX7R8BB104"
+		(property "Description" "Unpolarized capacitor"
 			(at 259.08 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -21055,6 +20938,103 @@
 			(project "CB_REV_C"
 				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
 					(reference "#PWR062")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x03_Pin")
+		(at 360.68 147.32 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e01596d6-c1ee-4ea9-8f2c-5ad6f15e9603")
+		(property "Reference" "S2"
+			(at 360.68 149.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03_Pin"
+			(at 360.68 152.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 360.68 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated"
+			(at 360.68 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label" "S?"
+			(at 360.68 147.32 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dbf515fd-6a7c-40b6-8433-028bad0382a3")
+		)
+		(pin "2"
+			(uuid "cf1270f4-0945-442b-b20e-ca2016a68e4b")
+		)
+		(pin "3"
+			(uuid "8fe8d96f-0b7f-4e47-8148-249cfc683b65")
+		)
+		(instances
+			(project "CB_REV_C"
+				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
+					(reference "S2")
 					(unit 1)
 				)
 			)
@@ -21216,6 +21196,103 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x03_Pin")
+		(at 360.68 152.4 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e12f4ce1-9759-4f4c-a0e2-671355e7e557")
+		(property "Reference" "S4"
+			(at 360.68 154.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03_Pin"
+			(at 360.68 157.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 360.68 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated"
+			(at 360.68 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label" "S?"
+			(at 360.68 152.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ed6b3d11-ad6c-4f14-8a0e-544b5f3dd19b")
+		)
+		(pin "2"
+			(uuid "57f5fb09-4b62-4988-8e77-e6ebf6311398")
+		)
+		(pin "3"
+			(uuid "dd1ec275-b77b-411a-94ca-5eafb372ca0d")
+		)
+		(instances
+			(project "CB_REV_C"
+				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
+					(reference "S4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:SMAJ5.0A")
 		(at 468.63 241.3 270)
 		(unit 1)
@@ -21249,7 +21326,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 463.55 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -21260,7 +21337,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
 			(at 468.63 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -21271,7 +21348,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "400W unidirectional Transient Voltage Suppressor, 5.0Vr, SMA(DO-214AC)"
 			(at 468.63 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -21292,6 +21369,200 @@
 			(project "CB_REV_C"
 				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
 					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x03_Pin")
+		(at 360.68 180.34 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e7c8a7dd-2da0-4da0-906e-313e288190dd")
+		(property "Reference" "S14"
+			(at 360.68 182.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03_Pin"
+			(at 360.68 185.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 360.68 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated"
+			(at 360.68 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label" "S?"
+			(at 360.68 180.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "8ef79480-2e85-47cc-a60a-d869f11b5fac")
+		)
+		(pin "1"
+			(uuid "6c1913a9-17f2-4887-8472-8ac1f83fc777")
+		)
+		(pin "2"
+			(uuid "1908a4c0-1269-449b-b059-5ddc66daa390")
+		)
+		(instances
+			(project "CB_REV_C"
+				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
+					(reference "S14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x03_Pin")
+		(at 360.68 167.64 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e7d00fbe-ec90-4d7a-a4e2-860a7d5daa52")
+		(property "Reference" "S9"
+			(at 360.68 170.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03_Pin"
+			(at 360.68 172.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 360.68 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated"
+			(at 360.68 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label" "S?"
+			(at 360.68 167.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1b356889-ff16-49ed-8bc0-6474b57cdaff")
+		)
+		(pin "3"
+			(uuid "5590a86f-6c96-4660-9813-86e1530cab12")
+		)
+		(pin "1"
+			(uuid "59dc832c-27f6-487b-b23a-65e8c2784a73")
+		)
+		(instances
+			(project "CB_REV_C"
+				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
+					(reference "S9")
 					(unit 1)
 				)
 			)
@@ -21354,17 +21625,6 @@
 			)
 		)
 		(property "Description" "Generic connectable mounting pin connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 99.06 359.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" "BM04B-GHS-TB"
 			(at 99.06 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -21480,7 +21740,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
-		(at 360.68 180.34 270)
+		(at 360.68 162.56 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -21490,9 +21750,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "eede27ab-c60c-4459-9e3e-21e77614a4a5")
-		(property "Reference" "J19"
-			(at 360.68 182.88 90)
+		(uuid "eebcd8a1-e283-496e-afba-a9695c21ade7")
+		(property "Reference" "S8"
+			(at 360.68 165.1 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21503,7 +21763,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03_Pin"
-			(at 360.68 185.42 90)
+			(at 360.68 167.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21514,7 +21774,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 360.68 180.34 0)
+			(at 360.68 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21525,7 +21785,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 360.68 180.34 0)
+			(at 360.68 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21536,7 +21796,18 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 360.68 180.34 0)
+			(at 360.68 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label" "S?"
+			(at 360.68 162.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21547,18 +21818,115 @@
 			)
 		)
 		(pin "1"
-			(uuid "864bf54c-7585-4aae-9f7e-f049e9873375")
+			(uuid "9046aa27-434e-456b-b5a6-72154cbb5157")
 		)
 		(pin "2"
-			(uuid "541a3bc1-f994-4850-9ee6-483b9fa2153e")
+			(uuid "2dd9cf83-ddd5-408c-a20c-3db2365f3092")
 		)
 		(pin "3"
-			(uuid "8867a058-d10d-4619-a1da-6cdae19e4e68")
+			(uuid "e984f13b-8bec-4035-bf9c-253c85ab9e4b")
 		)
 		(instances
 			(project "CB_REV_C"
 				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
-					(reference "J19")
+					(reference "S8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x03_Pin")
+		(at 360.68 154.94 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ef481ce2-4744-4662-9694-7e6437c16a32")
+		(property "Reference" "S5"
+			(at 360.68 157.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03_Pin"
+			(at 360.68 160.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 360.68 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated"
+			(at 360.68 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label" "S?"
+			(at 360.68 154.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c6c16b30-e3bc-4202-bd86-35349f7cb352")
+		)
+		(pin "2"
+			(uuid "b2faf7a8-d135-4c3c-bda6-1ea4e563ddf8")
+		)
+		(pin "3"
+			(uuid "06743cab-c8c2-4fb0-8e92-7dc51e0f56ad")
+		)
+		(instances
+			(project "CB_REV_C"
+				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
+					(reference "S5")
 					(unit 1)
 				)
 			)
@@ -21709,17 +22077,6 @@
 				)
 			)
 		)
-		(property "MP" "BM06B-GHS-TB"
-			(at 495.3 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "0c888124-e2ae-455f-83bc-e9ccb11af528")
 		)
@@ -21784,7 +22141,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 457.2 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -21795,7 +22152,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
 			(at 462.28 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -21806,7 +22163,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "400W unidirectional Transient Voltage Suppressor, 5.0Vr, SMA(DO-214AC)"
 			(at 462.28 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -21889,17 +22246,6 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 124.46 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" "AC0603FR-0775KL"
 			(at 124.46 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -22226,17 +22572,6 @@
 				)
 			)
 		)
-		(property "MP" "CSSU2512FT10L0"
-			(at 96.52 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "ab3ad9c6-b6cb-4388-bb0b-00296f567a17")
 		)
@@ -22325,92 +22660,6 @@
 			(project "CB_REV_C"
 				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
 					(reference "#PWR074")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x03_Pin")
-		(at 360.68 182.88 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fd345e12-4f01-4eaa-bc5b-39f134be4581")
-		(property "Reference" "J20"
-			(at 360.68 185.42 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x03_Pin"
-			(at 360.68 187.96 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 360.68 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 360.68 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 360.68 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fa5205c4-b1c3-4efe-8c98-b94e2012321f")
-		)
-		(pin "2"
-			(uuid "472ad969-c94a-4ae1-9a22-bc1e3dbaac59")
-		)
-		(pin "3"
-			(uuid "58d14b83-775e-4b26-9eaf-a3566137b1f1")
-		)
-		(instances
-			(project "CB_REV_C"
-				(path "/4a973649-3bfb-4d54-ba66-b6518ecd628a"
-					(reference "J20")
 					(unit 1)
 				)
 			)
@@ -22548,17 +22797,6 @@
 			)
 		)
 		(property "Description" "Generic connectable mounting pin connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 521.97 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" "BM08B-GHS-TB"
 			(at 521.97 55.88 0)
 			(hide yes)
 			(show_name no)

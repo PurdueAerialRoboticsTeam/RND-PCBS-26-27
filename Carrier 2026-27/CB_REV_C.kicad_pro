@@ -178,6 +178,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -189,6 +190,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -200,6 +202,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -470,13 +473,13 @@
       "endpoint_off_grid": "warning",
       "extra_units": "error",
       "field_name_whitespace": "warning",
-      "footprint_filter": "ignore",
+      "footprint_filter": "warning",
       "footprint_link_issues": "warning",
       "four_way_junction": "ignore",
       "global_label_dangling": "warning",
       "ground_pin_not_ground": "warning",
       "hier_label_mismatch": "error",
-      "isolated_pin_label": "warning",
+      "isolated_pin_label": "error",
       "label_dangling": "error",
       "label_multiple_wires": "warning",
       "lib_symbol_issues": "warning",
@@ -487,19 +490,19 @@
       "missing_unit": "warning",
       "multiple_net_names": "warning",
       "net_not_bus_member": "warning",
-      "no_connect_connected": "warning",
+      "no_connect_connected": "error",
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
-      "pin_not_driven": "error",
-      "pin_to_pin": "warning",
-      "power_pin_not_driven": "error",
+      "pin_not_driven": "warning",
+      "pin_to_pin": "ignore",
+      "power_pin_not_driven": "warning",
       "same_local_global_label": "warning",
       "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
       "simulation_model_issue": "ignore",
-      "single_global_label": "ignore",
+      "single_global_label": "error",
       "stacked_pin_name": "warning",
       "unannotated": "error",
       "unconnected_wire_endpoint": "warning",
@@ -544,8 +547,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -590,12 +593,6 @@
           "show": true
         },
         {
-          "group_by": false,
-          "label": "Qty",
-          "name": "${QUANTITY}",
-          "show": true
-        },
-        {
           "group_by": true,
           "label": "Value",
           "name": "Value",
@@ -603,332 +600,50 @@
         },
         {
           "group_by": false,
-          "label": "MP",
-          "name": "MP",
-          "show": true
-        },
-        {
-          "group_by": true,
-          "label": "DNP",
-          "name": "${DNP}",
-          "show": true
-        },
-        {
-          "group_by": true,
-          "label": "Exclude from BOM",
-          "name": "${EXCLUDE_FROM_BOM}",
-          "show": true
-        },
-        {
-          "group_by": true,
-          "label": "Exclude from Board",
-          "name": "${EXCLUDE_FROM_BOARD}",
-          "show": true
+          "label": "Datasheet",
+          "name": "Datasheet",
+          "show": false
         },
         {
           "group_by": true,
           "label": "Footprint",
           "name": "Footprint",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Do Not Place",
+          "name": "${DNP}",
           "show": true
         },
         {
           "group_by": false,
-          "label": "Datasheet",
-          "name": "Datasheet",
+          "label": "Exclude from BOM",
+          "name": "${EXCLUDE_FROM_BOM}",
           "show": true
         },
         {
           "group_by": false,
-          "label": "A_MAX",
-          "name": "A_MAX",
-          "show": false
+          "label": "Exclude from Board",
+          "name": "${EXCLUDE_FROM_BOARD}",
+          "show": true
         },
         {
           "group_by": false,
-          "label": "A_MIN",
-          "name": "A_MIN",
-          "show": false
+          "label": "Exclude from Simulation",
+          "name": "${EXCLUDE_FROM_SIM}",
+          "show": true
         },
         {
           "group_by": false,
-          "label": "A_NOM",
-          "name": "A_NOM",
-          "show": false
+          "label": "Exclude from Position Files",
+          "name": "${EXCLUDE_FROM_POS_FILES}",
+          "show": true
         },
         {
           "group_by": false,
-          "label": "Availability",
-          "name": "Availability",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "B_MAX",
-          "name": "B_MAX",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "B_MIN",
-          "name": "B_MIN",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "B_NOM",
-          "name": "B_NOM",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Check_prices",
-          "name": "Check_prices",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "D1_MAX",
-          "name": "D1_MAX",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "D1_MIN",
-          "name": "D1_MIN",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "D1_NOM",
-          "name": "D1_NOM",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "D2_MAX",
-          "name": "D2_MAX",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "DMAX",
-          "name": "DMAX",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "DMIN",
-          "name": "DMIN",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "DNOM",
-          "name": "DNOM",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "D_MAX",
-          "name": "D_MAX",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "D_MIN",
-          "name": "D_MIN",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "D_NOM",
-          "name": "D_NOM",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Description_1",
-          "name": "Description_1",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "E1_MAX",
-          "name": "E1_MAX",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "E1_MIN",
-          "name": "E1_MIN",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "E1_NOM",
-          "name": "E1_NOM",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "E2_MAX",
-          "name": "E2_MAX",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "EMAX",
-          "name": "EMAX",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "EMIN",
-          "name": "EMIN",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "ENOM",
-          "name": "ENOM",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "E_MAX",
-          "name": "E_MAX",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "E_MIN",
-          "name": "E_MIN",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "E_NOM",
-          "name": "E_NOM",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "L1_MAX",
-          "name": "L1_MAX",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "L1_MIN",
-          "name": "L1_MIN",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "L1_NOM",
-          "name": "L1_NOM",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "L_MAX",
-          "name": "L_MAX",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "L_MIN",
-          "name": "L_MIN",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "L_NOM",
-          "name": "L_NOM",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "MANUFACTURER",
-          "name": "MANUFACTURER",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "MAXIMUM_PACKAGE_HEIGHT",
-          "name": "MAXIMUM_PACKAGE_HEIGHT",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "MF",
-          "name": "MF",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "PACKAGE_TYPE",
-          "name": "PACKAGE_TYPE",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "PARTREV",
-          "name": "PARTREV",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "PINS",
-          "name": "PINS",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "PIN_COUNT",
-          "name": "PIN_COUNT",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Package",
-          "name": "Package",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Price",
-          "name": "Price",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "SNAPEDA_PACKAGE_ID",
-          "name": "SNAPEDA_PACKAGE_ID",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "STANDARD",
-          "name": "STANDARD",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "SnapEDA_Link",
-          "name": "SnapEDA_Link",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "VACANCIES",
-          "name": "VACANCIES",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "A1_MIN",
-          "name": "A1_MIN",
+          "label": "Qty",
+          "name": "${QUANTITY}",
           "show": false
         },
         {
@@ -945,23 +660,17 @@
         },
         {
           "group_by": false,
-          "label": "Part Number",
-          "name": "Part Number",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "PurchaseLink",
-          "name": "PurchaseLink",
+          "label": "Label",
+          "name": "Label",
           "show": false
         }
       ],
-      "filter_string": "",
+      "filter_string": "j",
       "group_symbols": true,
       "include_excluded_from_bom": true,
       "name": "",
-      "sort_asc": false,
-      "sort_field": "MP"
+      "sort_asc": true,
+      "sort_field": "Reference"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -1012,7 +721,7 @@
         "uuid": "4a973649-3bfb-4d54-ba66-b6518ecd628a"
       }
     ],
-    "used_designators": "R1-2,R5-6,R9-11,R14,R20-33,#FLG1,Cin1-2,J2,J23-30,#PWR2,#PWR6-8,#PWR27,#PWR29,#PWR32-83,D1-4,D6-24,C2,C4-7,C13-41,F1-4,H1-4,Rt1-3,U1,U3",
+    "used_designators": "#FLG1,#PWR2,#PWR6-8,#PWR27,#PWR29,#PWR32-83,C2,C4-7,C13-41,Cin1-2,D1-4,D6-24,F1-4,H1-4,J2,J20-21,J23-42,R1-2,R5-6,R9-11,R14,R20-33,Rt1-3,S1-14,U1,U3",
     "variants": []
   },
   "sheets": [
