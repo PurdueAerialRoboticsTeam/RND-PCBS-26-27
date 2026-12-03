@@ -3287,7 +3287,7 @@
 	(footprint "Connector_AMASS:AMASS_XT30PW-F_1x02_P2.50mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "60cbf442-8c40-48c3-975a-badc9ecc2249")
-		(at 149.35 106 -90)
+		(at 148.85 106 -90)
 		(descr "Connector XT30 Horizontal PCB Female, https://www.tme.eu/Document/f383737e340bfdab1f665284174b4ea2/XT30PW-F.pdf")
 		(tags "RC Connector XT30")
 		(property "Reference" "J2"
@@ -5039,13 +5039,13 @@
 	(footprint "Connector_AMASS:AMASS_XT30PW-F_1x02_P2.50mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "91d06818-9ec1-4179-b462-3425732a2161")
-		(at 110.65 110.5 90)
+		(at 111.05 110.5 90)
 		(descr "Connector XT30 Horizontal PCB Female, https://www.tme.eu/Document/f383737e340bfdab1f665284174b4ea2/XT30PW-F.pdf")
 		(tags "RC Connector XT30")
 		(property "Reference" "J30"
 			(at 2.5 -15.5 90)
 			(layer "F.SilkS")
-			(uuid "10409568-7eda-4036-9c7e-63bfdaffd613")
+			(uuid "71959d88-e201-42f2-b108-b6a999571552")
 			(effects
 				(font
 					(size 1 1)
@@ -5056,7 +5056,7 @@
 		(property "Value" "Conn_01x02_Pin"
 			(at 2.5 3.5 90)
 			(layer "F.Fab")
-			(uuid "e16458ce-e609-4969-a74f-b994a8e1c263")
+			(uuid "07d4af5f-68b6-45d0-a7d4-6a1cf6c4d42c")
 			(effects
 				(font
 					(size 1 1)
@@ -5069,7 +5069,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c6e017a3-99da-439b-97a6-56bd10ea160e")
+			(uuid "d550d1d6-ee7a-47a6-8e1a-104ec64b3c17")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5082,7 +5082,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "26907836-4f28-4d1f-a8f9-2fc7992e2952")
+			(uuid "50ea4999-bea8-4bba-ac0b-aeed2720d552")
 			(effects
 				(font
 					(size 1.27 1.27)
