@@ -22528,7 +22528,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.01"
+		(property "Value" "0.005"
 			(at 93.98 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22562,6 +22562,17 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
+			(at 96.52 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "WSLP25125L000FEA"
 			(at 96.52 43.18 0)
 			(hide yes)
 			(show_name no)
