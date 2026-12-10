@@ -45,3 +45,6 @@ PDB/out
 
 # Local project settings
 *.kicad_prl
+
+# KiCad local history (KiCad 10)
+**/.history/
