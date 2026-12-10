@@ -216,6 +216,8 @@
         0.0,
         0.1,
         0.25,
+        0.5,
+        1.0,
         1.75
       ],
       "tuning_pattern_settings": {
@@ -851,7 +853,7 @@
         "uuid": "4a973649-3bfb-4d54-ba66-b6518ecd628a"
       }
     ],
-    "used_designators": "#FLG1,#PWR2,#PWR6-8,#PWR27,#PWR29,#PWR32-83,C2,C4-7,C13-41,Cin1-2,D1-4,D6-24,F1-4,H1-4,J2,J20-21,J23-42,R1-2,R5-6,R9-11,R14,R20-33,Rt1-3,S1-14,U1,U3",
+    "used_designators": "#FLG1,#PWR2,#PWR6-8,#PWR27,#PWR29,#PWR32-83,C2-7,C13-41,Cin1-2,D1-4,D6-27,F1-4,H1-4,J2,J20-21,J23-42,R1-2,R5-6,R9-11,R14,R20-33,Rt1-3,S1-14,U1,U3",
     "variants": []
   },
   "sheets": [
