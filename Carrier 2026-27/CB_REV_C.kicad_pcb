@@ -114,7 +114,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -7140,7 +7139,7 @@
 			(at 0.2159 -19.4071 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "b591dcb5-d118-4bb6-a573-2d7fdaebf9ab")
+			(uuid "759f1a4b-a69f-460a-b8fe-21c8aaaea78e")
 			(effects
 				(font
 					(size 1 1)
@@ -7151,7 +7150,7 @@
 		(property "Value" "Cube80Pin"
 			(at 0.2159 14.3525 0)
 			(layer "F.Fab")
-			(uuid "793ca449-0a01-4508-b822-494cdcafb258")
+			(uuid "84b79a2c-3179-4842-83d8-238a23bda1a4")
 			(effects
 				(font
 					(size 1 1)
@@ -7163,7 +7162,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "29413ef2-47c3-41de-b7ac-5956b776a5d9")
+			(uuid "f4796774-1a80-478a-90a8-0f641a7988c8")
 			(effects
 				(font
 					(size 1 1)
@@ -7175,7 +7174,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "21c8440e-2f2c-4ab7-a957-25c789e6d204")
+			(uuid "02b07685-9348-4ee3-a26a-6c6bf897ed4a")
 			(effects
 				(font
 					(size 1 1)
@@ -11792,6 +11791,7 @@
 		(property "Reference" "J26"
 			(at 0 4 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "9ba533d2-2a25-4f2c-83d6-24d658e21bb9")
 			(effects
 				(font
@@ -11802,8 +11802,8 @@
 			)
 		)
 		(property "Value" "I2C_2"
-			(at 0 -4 0)
-			(layer "B.Fab")
+			(at 0 4 0)
+			(layer "B.SilkS")
 			(uuid "9d1c8bac-b791-4a57-b912-04fbb1d5fb39")
 			(effects
 				(font
@@ -12267,6 +12267,7 @@
 		(property "Reference" "J28"
 			(at 0 4 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "84fc0be3-c73d-459b-a6ee-d5b67da1cb30")
 			(effects
 				(font
@@ -12277,8 +12278,8 @@
 			)
 		)
 		(property "Value" "CAN1"
-			(at 0 -4 0)
-			(layer "B.Fab")
+			(at -2.3 4.2 0)
+			(layer "B.SilkS")
 			(uuid "641d7b29-5f00-4bf5-b647-f5375818dabb")
 			(effects
 				(font
@@ -13644,6 +13645,7 @@
 		(property "Reference" "J25"
 			(at 0 4 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "a6c3c199-0888-44ca-8bd7-7ba9625630e2")
 			(effects
 				(font
@@ -13654,8 +13656,8 @@
 			)
 		)
 		(property "Value" "I2C_2"
-			(at 0 -4 0)
-			(layer "B.Fab")
+			(at 2.075 4.5 0)
+			(layer "B.SilkS")
 			(uuid "716d45b9-101b-4914-bff0-ccc500b6a05e")
 			(effects
 				(font
@@ -16758,6 +16760,7 @@
 		(property "Reference" "J27"
 			(at 0 4 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "b98be680-181e-4179-95d1-d0fe8bbeea91")
 			(effects
 				(font
@@ -16768,8 +16771,8 @@
 			)
 		)
 		(property "Value" "UART_5"
-			(at 0 -4 0)
-			(layer "B.Fab")
+			(at 0 4 0)
+			(layer "B.SilkS")
 			(uuid "8b13c0d6-52b4-4297-b1e0-f036e0000fb9")
 			(effects
 				(font
@@ -17679,6 +17682,7 @@
 		(property "Reference" "J24"
 			(at 0 4 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "f5786ec3-a373-4a29-8a7c-ff8c0cd40a90")
 			(effects
 				(font
@@ -17689,8 +17693,8 @@
 			)
 		)
 		(property "Value" "I2C_1"
-			(at 0 -4 0)
-			(layer "B.Fab")
+			(at 0 4 0)
+			(layer "B.SilkS")
 			(uuid "a91d586e-9120-4ba6-b668-2754fdfa330a")
 			(effects
 				(font
@@ -18449,6 +18453,7 @@
 		(property "Reference" "J7"
 			(at 0 4 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "6aac5d62-0048-4913-874d-82c8ab71f98d")
 			(effects
 				(font
@@ -18459,8 +18464,8 @@
 			)
 		)
 		(property "Value" "UART2"
-			(at 0 -4 0)
-			(layer "B.Fab")
+			(at 0 4 0)
+			(layer "B.SilkS")
 			(uuid "917950d6-fc26-4af1-bf06-5059ebf29854")
 			(effects
 				(font
@@ -19268,6 +19273,7 @@
 		(property "Reference" "J6"
 			(at 0 4 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "41b4edbe-1afe-4ec3-9d9a-c75534cec52a")
 			(effects
 				(font
@@ -19278,8 +19284,8 @@
 			)
 		)
 		(property "Value" "UART1"
-			(at 0 -4 0)
-			(layer "B.Fab")
+			(at 0 4 0)
+			(layer "B.SilkS")
 			(uuid "0c25a34a-7856-4a4d-97f1-083493aba270")
 			(effects
 				(font
@@ -21028,6 +21034,7 @@
 		(property "Reference" "J4"
 			(at 0 4 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "4b723f76-608c-4e77-9ac9-6e992fa47807")
 			(effects
 				(font
@@ -21037,9 +21044,9 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "UART3"
-			(at 0 -4 0)
-			(layer "B.Fab")
+		(property "Value" "GPS1"
+			(at 0 4 0)
+			(layer "B.SilkS")
 			(uuid "ab92d3b5-0a47-4515-bfab-492f7c59b643")
 			(effects
 				(font
@@ -22648,6 +22655,7 @@
 		(property "Reference" "J29"
 			(at 0 4 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "06db4ff3-a85a-4c87-b1cf-857dc356306d")
 			(effects
 				(font
@@ -22658,8 +22666,8 @@
 			)
 		)
 		(property "Value" "CAN2"
-			(at 0 -4 0)
-			(layer "B.Fab")
+			(at 0 4 0)
+			(layer "B.SilkS")
 			(uuid "5c91cfca-acd4-48c4-bd2f-1fcdf6513f69")
 			(effects
 				(font
@@ -23428,6 +23436,7 @@
 		(property "Reference" "J23"
 			(at 0 4 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "74a50794-1e29-4163-b438-0bec181efb81")
 			(effects
 				(font
@@ -23438,8 +23447,8 @@
 			)
 		)
 		(property "Value" "I2C_1"
-			(at 0 -4 0)
-			(layer "B.Fab")
+			(at 0 4 0)
+			(layer "B.SilkS")
 			(uuid "3211c36f-7f6e-44b2-8a63-78e373157500")
 			(effects
 				(font
@@ -23903,6 +23912,7 @@
 		(property "Reference" "J5"
 			(at 0 4 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "47e68645-e580-4ccb-a9d8-db2d51154acb")
 			(effects
 				(font
@@ -23912,9 +23922,9 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "UART4"
-			(at 0 -4 0)
-			(layer "B.Fab")
+		(property "Value" "GPS2"
+			(at 0 4 0)
+			(layer "B.SilkS")
 			(uuid "000466f4-d8bf-40a7-be2a-c221be35549c")
 			(effects
 				(font
@@ -26522,6 +26532,7 @@
 		(property "Reference" "J3"
 			(at 0 4 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "2f6d6e4b-a7a7-4722-96be-92b2a480da01")
 			(effects
 				(font
@@ -26532,8 +26543,8 @@
 			)
 		)
 		(property "Value" "I2C_2"
-			(at 0 -4 0)
-			(layer "B.Fab")
+			(at 0 4 0)
+			(layer "B.SilkS")
 			(uuid "39dad0f4-ddf3-47d9-bf00-c5369f85fe1b")
 			(effects
 				(font
@@ -35579,6 +35590,54 @@
 		(uuid "f55fc537-770d-4e3f-b9be-0b3b90908d2c")
 	)
 	(segment
+		(start 128.9 114.0875)
+		(end 128.8125 114.0875)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "Net-(R1-Pad2)")
+		(uuid "41c44c35-6aa3-4d5c-a299-0b02d5f70c8e")
+	)
+	(segment
+		(start 128.5 114.0875)
+		(end 128.5125 114.0875)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "Net-(R1-Pad2)")
+		(uuid "445be93d-7187-493f-a7e2-cdbd2e4d7a48")
+	)
+	(segment
+		(start 129.4125 113.575)
+		(end 128.9 114.0875)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "Net-(R1-Pad2)")
+		(uuid "821d4d91-168c-4208-b238-8bd56587719f")
+	)
+	(segment
+		(start 131.1 113.575)
+		(end 129.4125 113.575)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "Net-(R1-Pad2)")
+		(uuid "90dec271-a910-4735-8e74-f158770f7af2")
+	)
+	(segment
+		(start 128.8125 114.0875)
+		(end 127.2 115.7)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "Net-(R1-Pad2)")
+		(uuid "d93e579e-8128-41ca-8e96-3382e4f6d024")
+	)
+	(segment
+		(start 127.2 115.7)
+		(end 126.0125 115.7)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "Net-(R1-Pad2)")
+		(uuid "f56bc50e-df04-4fc2-8640-330d06c0cea6")
+	)
+	(segment
 		(start 136 117.5625)
 		(end 135.04 118.5225)
 		(width 0.25)
@@ -35713,54 +35772,6 @@
 		(layer "In2.Cu")
 		(net "Net-(U1-EN)")
 		(uuid "b3f1c40a-9e45-4f9e-9dff-060cbd289edb")
-	)
-	(segment
-		(start 128.9 114.0875)
-		(end 128.8125 114.0875)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "Net-(R1-Pad2)")
-		(uuid "41c44c35-6aa3-4d5c-a299-0b02d5f70c8e")
-	)
-	(segment
-		(start 128.5 114.0875)
-		(end 128.5125 114.0875)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "Net-(R1-Pad2)")
-		(uuid "445be93d-7187-493f-a7e2-cdbd2e4d7a48")
-	)
-	(segment
-		(start 129.4125 113.575)
-		(end 128.9 114.0875)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "Net-(R1-Pad2)")
-		(uuid "821d4d91-168c-4208-b238-8bd56587719f")
-	)
-	(segment
-		(start 131.1 113.575)
-		(end 129.4125 113.575)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "Net-(R1-Pad2)")
-		(uuid "90dec271-a910-4735-8e74-f158770f7af2")
-	)
-	(segment
-		(start 128.8125 114.0875)
-		(end 127.2 115.7)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "Net-(R1-Pad2)")
-		(uuid "d93e579e-8128-41ca-8e96-3382e4f6d024")
-	)
-	(segment
-		(start 127.2 115.7)
-		(end 126.0125 115.7)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "Net-(R1-Pad2)")
-		(uuid "f56bc50e-df04-4fc2-8640-330d06c0cea6")
 	)
 	(zone
 		(net "GND")

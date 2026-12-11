@@ -10949,7 +10949,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "UART4"
+		(property "Value" "GPS2"
 			(at 511.81 109.5755 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22447,7 +22447,7 @@
 				)
 			)
 		)
-		(property "Value" "UART3"
+		(property "Value" "GPS1"
 			(at 521.97 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
